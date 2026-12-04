@@ -1,6 +1,6 @@
-# Hi, I'm Reilly Walter
-
-**Developer Tooling | Python · CLI · MCP · Windows**
+<div align="center">
+  <img src="assets/header.svg" alt="Hi, I'm Reilly Walter" width="100%" />
+</div>
 
 I build fast, practical developer utilities and open-source CLI/MCP tools that remove everyday local environment friction.
 
