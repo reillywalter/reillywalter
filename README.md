@@ -49,3 +49,5 @@ uvx --from win-dev-doctor wdd check
 - **GitHub:** [@reillywalter](https://github.com/reillywalter)
 - **PyPI:** [win-dev-doctor](https://pypi.org/project/win-dev-doctor/)
 - **Dev.to:** [dev.to/reillywalter](https://dev.to/reillywalter)
+- **Reddit:** [u/reillywalter_dev](https://www.reddit.com/user/reillywalter_dev/)
+- **X (Twitter):** [@hjhgf65qatd](https://x.com/hjhgf65qatd)
